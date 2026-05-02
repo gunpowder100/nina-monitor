@@ -1,0 +1,14 @@
+config.env
+seen_warnings*.json
+*.bak
+*.bak*
+*.backup
+__pycache__/
+current_warnings.json
+pegel_history.json
+pegel_last_daily.json
+pegel_state.json
+pegel_wsw_rlk_daily.json
+pegel_wsw_rlk_state.json
+pegel_wsw_wupper_daily.json
+pegel_wsw_wupper_state.json
